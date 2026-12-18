@@ -1,6 +1,8 @@
 set(LIB_NAME lib_uip)
 set(LIB_VERSION 0.1.0)
 
+message(WARNING "This build depends on ${LIB_NAME}, an experimental library.")
+
 # uIP is a git submodule of this repository. Paths are relative to this
 # directory.
 set(LIB_UIP_CORE ../third_party/uip/uip)
