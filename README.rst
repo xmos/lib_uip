@@ -24,18 +24,6 @@ system and no dynamic memory, and works on one packet at a time in a single buff
 environments. ``lib_uip`` is for an application which needs the smallest TCP/IP stack and can work
 within the limits of uIP.
 
-``lib_uip`` holds no network code of its own. uIP is a git submodule in ``third_party/uip``, of
-`xmosforks/uip <https://github.com/xmosforks/uip>`_, a maintained fork of uIP 1.0 which fixes
-faults in the handling of received packets, among them those of the AMNESIA:33 study. Its
-``CHANGELOG.rst`` lists each change.
-
-* Upstream: https://github.com/adamdunkels/uip
-* Upstream version: ``uip-1-0`` (uIP 1.0)
-* XMOS downstream revision: ``uip-1-0+xmos.1``
-
-uIP keeps its own licence, which is in ``third_party/uip/LICENSE``. The files of this library are
-under the XMOS Public Licence in ``LICENSE.rst``.
-
 ********
 Features
 ********
@@ -71,6 +59,24 @@ Required libraries (dependencies)
 *********************************
 
 * None
+
+****************
+Third-party code
+****************
+
+``lib_uip`` builds the uIP TCP/IP stack from a pinned Git submodule.
+
+* Upstream project: `uIP <https://github.com/adamdunkels/uip>`_.
+* Upstream version: ``uip-1-0`` (uIP 1.0).
+* XMOS fork: `xmosforks/uip <https://github.com/xmosforks/uip>`_.
+* XMOS downstream revision: ``uip-1-0+xmos.1``.
+* Location: ``third_party/uip``.
+
+The XMOS fork fixes faults in the handling of received packets, including faults identified
+in the AMNESIA:33 study. The fork's ``CHANGELOG.rst`` lists the changes.
+
+uIP keeps its own licence, which is in ``third_party/uip/LICENSE``. The files of this library are
+under the XMOS Public Licence in ``LICENSE.rst``.
 
 *************************
 Related application notes
