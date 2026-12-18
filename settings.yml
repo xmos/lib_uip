@@ -9,7 +9,7 @@ documentation:
   exclude_patterns_path: doc/exclude_patterns.inc
   root_doc: doc/rst/lib_uip.rst
   linkcheck_ignore_regex: ['']
-  cognidox_part_number: XM-000000-UG
+  cognidox_part_number: XM-015772-UG
   doxygen_projects:
     lib_uip:
       doxyfile_path: doc/Doxyfile.inc
@@ -21,3 +21,6 @@ documentation:
       pdf_title: '{{title}} (README)'
       pdf_filename: '{{lib_name}}_v{{version}}_readme'
       pdf_short: yes
+
+software:
+  cognidox_part_number: XM-015771-SM
