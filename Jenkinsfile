@@ -1,6 +1,6 @@
 // This file relates to internal XMOS infrastructure and should be ignored by external users
 
-@Library('xmos_jenkins_shared_library@v0.56.0') _
+@Library('xmos_jenkins_shared_library@v0.57.0') _
 
 getApproval()
 pipeline {
@@ -19,7 +19,7 @@ pipeline {
         )
         string(
             name: 'INFR_APPS_VERSION',
-            defaultValue: 'v4.0.0',
+            defaultValue: 'develop',
             description: 'The infr_apps version'
         )
     }
